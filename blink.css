@@ -1,0 +1,47 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+
+}
+body{
+    position: relative;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    width: 100vw;
+    height: 16vh;
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    background-color: aqua;
+}
+.banner{
+position: relative;
+height: 100vh;
+width: 80vw;
+background-color: blueviolet;
+}
+.categories{
+    position: relative;
+    background-color: plum;
+    height: 100vh;
+    width: 100vw;
+
+}
+/* .categories::hover{
+     */
+/* } */
+.logo{
+    height: 100%;
+    width: 14%;
+    padding: 12px;
+    padding-left: 18px;
+    background-color: aliceblue;
+}
+.location{
+    height: 100%;
+    width: 23%;
+    background-color: bisque;
+}
